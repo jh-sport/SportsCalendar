@@ -2313,48 +2313,6 @@
   {
    "t": "Premier League weekend",
    "s": "Football",
-   "d": "2027-01-16",
-   "bbc": [
-    "tv",
-    "ip",
-    "r",
-    "on"
-   ],
-   "other": "Sky Sports / TNT Sports",
-   "note": "Bournemouth v Ipswich, Aston Villa v Man Utd, Brentford v Brighton, Chelsea v Sunderland, Coventry v Everton, Hull v Arsenal, Liverpool v Palace, Man City v Forest, Newcastle v Fulham, Spurs v Leeds. Listed at 3pm until TV picks are announced (released in blocks a few weeks ahead). MOTD Sat night and MOTD2 Sun night on BBC One; 5 Live commentaries.",
-   "st": "p"
-  },
-  {
-   "t": "Premier League weekend",
-   "s": "Football",
-   "d": "2027-01-23",
-   "bbc": [
-    "tv",
-    "ip",
-    "r",
-    "on"
-   ],
-   "other": "Sky Sports / TNT Sports",
-   "note": "Arsenal v Newcastle, Brighton v Man City, Palace v Spurs, Everton v Brentford, Fulham v Aston Villa, Ipswich v Hull, Leeds v Chelsea, Man Utd v Liverpool, Forest v Bournemouth, Sunderland v Coventry. Listed at 3pm until TV picks are announced (released in blocks a few weeks ahead). MOTD Sat night and MOTD2 Sun night on BBC One; 5 Live commentaries.",
-   "st": "p"
-  },
-  {
-   "t": "Premier League weekend",
-   "s": "Football",
-   "d": "2027-01-30",
-   "bbc": [
-    "tv",
-    "ip",
-    "r",
-    "on"
-   ],
-   "other": "Sky Sports / TNT Sports",
-   "note": "Bournemouth v Fulham, Aston Villa v Ipswich, Brentford v Man Utd, Chelsea v Forest, Coventry v Leeds, Hull v Palace, Liverpool v Everton (Merseyside derby), Man City v Arsenal, Newcastle v Brighton, Spurs v Sunderland. Listed at 3pm until TV picks are announced (released in blocks a few weeks ahead). MOTD Sat night and MOTD2 Sun night on BBC One; 5 Live commentaries.",
-   "st": "p"
-  },
-  {
-   "t": "Premier League weekend",
-   "s": "Football",
    "d": "2027-02-06",
    "bbc": [
     "tv",
@@ -3775,8 +3733,7 @@
     "ip",
     "on"
    ],
-   "note": "Highlights of the day's Premier League games on BBC One and iPlayer, usually late evening; check listings.",
-   "st": "p"
+   "note": "Highlights of the day's Premier League games on BBC One and iPlayer, usually late evening; check listings."
   },
   {
    "t": "Match of the Day 2",
@@ -3787,8 +3744,7 @@
     "ip",
     "on"
    ],
-   "note": "Sunday highlights on BBC One. Shown if the round has Sunday games once TV picks are made.",
-   "st": "p"
+   "note": "Highlights of the day's Premier League games on BBC One and iPlayer, usually late evening; check listings."
   },
   {
    "t": "Match of the Day",
@@ -3799,8 +3755,7 @@
     "ip",
     "on"
    ],
-   "note": "Highlights of the day's Premier League games on BBC One and iPlayer, usually late evening; check listings.",
-   "st": "p"
+   "note": "Highlights of the day's Premier League games on BBC One and iPlayer, usually late evening; check listings."
   },
   {
    "t": "Match of the Day 2",
@@ -3811,8 +3766,7 @@
     "ip",
     "on"
    ],
-   "note": "Sunday highlights on BBC One. Shown if the round has Sunday games once TV picks are made.",
-   "st": "p"
+   "note": "Highlights of the day's Premier League games on BBC One and iPlayer, usually late evening; check listings."
   },
   {
    "t": "Match of the Day",
@@ -3823,8 +3777,7 @@
     "ip",
     "on"
    ],
-   "note": "Highlights of the day's Premier League games on BBC One and iPlayer, usually late evening; check listings.",
-   "st": "p"
+   "note": "Highlights of the day's Premier League games on BBC One and iPlayer, usually late evening; check listings."
   },
   {
    "t": "Match of the Day 2",
@@ -3835,8 +3788,7 @@
     "ip",
     "on"
    ],
-   "note": "Sunday highlights on BBC One. Shown if the round has Sunday games once TV picks are made.",
-   "st": "p"
+   "note": "Highlights of the day's Premier League games on BBC One and iPlayer, usually late evening; check listings."
   },
   {
    "t": "Match of the Day",
@@ -6830,6 +6782,123 @@
     "on"
    ],
    "note": "BBC Alba and iPlayer."
+  },
+  {
+   "t": "Premier League",
+   "s": "Football",
+   "d": "2027-01-16",
+   "bbc": [
+    "tv",
+    "ip",
+    "r",
+    "on"
+   ],
+   "other": "Sky Sports / TNT Sports",
+   "note": "Coventry v Everton 12:30 (TNT); Chelsea v Sunderland, Hull v Arsenal, Liverpool v Palace, Man City v Forest, Newcastle v Fulham 15:00; Aston Villa v Man Utd 17:30 (Sky). 5 Live commentaries. Confirmed by the Premier League (19 Nov)."
+  },
+  {
+   "t": "Premier League",
+   "s": "Football",
+   "d": "2027-01-17",
+   "bbc": [
+    "tv",
+    "ip",
+    "r",
+    "on"
+   ],
+   "other": "Sky Sports / TNT Sports",
+   "note": "Bournemouth v Ipswich 14:00, Spurs v Leeds 16:30 (Sky). 5 Live commentaries. Confirmed by the Premier League (19 Nov)."
+  },
+  {
+   "t": "Premier League (Monday night)",
+   "s": "Football",
+   "d": "2027-01-18",
+   "bbc": [
+    "tv",
+    "ip",
+    "r",
+    "on"
+   ],
+   "other": "Sky Sports",
+   "note": "Brentford v Brighton 20:00 (Sky). 5 Live commentaries. Confirmed by the Premier League (19 Nov)."
+  },
+  {
+   "t": "Premier League",
+   "s": "Football",
+   "d": "2027-01-23",
+   "bbc": [
+    "tv",
+    "ip",
+    "r",
+    "on"
+   ],
+   "other": "Sky Sports / TNT Sports",
+   "note": "Fulham v Aston Villa, Ipswich v Hull 15:00; Arsenal v Newcastle 17:30 (Sky); Brighton v Man City 20:00 (TNT). 5 Live commentaries. Confirmed by the Premier League (19 Nov)."
+  },
+  {
+   "t": "Premier League",
+   "s": "Football",
+   "d": "2027-01-24",
+   "bbc": [
+    "tv",
+    "ip",
+    "r",
+    "on"
+   ],
+   "other": "Sky Sports / TNT Sports",
+   "note": "Palace v Spurs, Everton v Brentford, Forest v Bournemouth, Sunderland v Coventry 14:00; Man Utd v Liverpool 16:30 (all Sky). Palace, Forest and Sunderland games moved for Thursday European ties. 5 Live commentaries. Confirmed by the Premier League (19 Nov)."
+  },
+  {
+   "t": "Premier League (Monday night)",
+   "s": "Football",
+   "d": "2027-01-25",
+   "bbc": [
+    "tv",
+    "ip",
+    "r",
+    "on"
+   ],
+   "other": "Sky Sports",
+   "note": "Leeds v Chelsea 20:00 (Sky). 5 Live commentaries. Confirmed by the Premier League (19 Nov)."
+  },
+  {
+   "t": "Premier League",
+   "s": "Football",
+   "d": "2027-01-30",
+   "bbc": [
+    "tv",
+    "ip",
+    "r",
+    "on"
+   ],
+   "other": "Sky Sports / TNT Sports",
+   "note": "Liverpool v Everton 12:30 (TNT; Merseyside derby); Aston Villa v Ipswich, Newcastle v Brighton 15:00; Chelsea v Forest 17:30 (Sky). 5 Live commentaries. Confirmed by the Premier League (19 Nov)."
+  },
+  {
+   "t": "Premier League",
+   "s": "Football",
+   "d": "2027-01-31",
+   "bbc": [
+    "tv",
+    "ip",
+    "r",
+    "on"
+   ],
+   "other": "Sky Sports / TNT Sports",
+   "note": "Bournemouth v Fulham, Coventry v Leeds, Hull v Palace, Spurs v Sunderland 14:00; Man City v Arsenal 16:30 (all Sky). 5 Live commentaries. Confirmed by the Premier League (19 Nov)."
+  },
+  {
+   "t": "Premier League (Monday night)",
+   "s": "Football",
+   "d": "2027-02-01",
+   "bbc": [
+    "tv",
+    "ip",
+    "r",
+    "on"
+   ],
+   "other": "Sky Sports",
+   "note": "Brentford v Man Utd 20:00 (Sky). 5 Live commentaries. Confirmed by the Premier League (19 Nov)."
   }
  ],
  "seasons": [
