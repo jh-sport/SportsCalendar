@@ -1477,7 +1477,8 @@
    ],
    "note": "BBC deal runs to 2027.",
    "d": "2026-12-13",
-   "loc": "Belgrade"
+   "loc": "Belgrade",
+   "time": "09:00"
   },
   {
    "t": "London International Horse Show",
@@ -6499,6 +6500,336 @@
     "on"
    ],
    "note": "Early date in the Olympic year. The BBC's European Athletics deal runs to 2027."
+  },
+  {
+   "t": "Celtic Challenge: Gwalia Lightning v Glasgow Warriors",
+   "s": "Rugby union",
+   "d": "2026-12-05",
+   "time": "12:00",
+   "bbc": [
+    "ip",
+    "on"
+   ],
+   "note": "Women's Celtic Challenge (Wales, Scotland, Ireland). Live on iPlayer and the BBC Sport website."
+  },
+  {
+   "t": "Celtic Challenge: Wolfhounds v Brython Thunder",
+   "s": "Rugby union",
+   "d": "2026-12-05",
+   "time": "13:00",
+   "bbc": [
+    "ip",
+    "on"
+   ],
+   "note": "Women's Celtic Challenge (Wales, Scotland, Ireland). Live on iPlayer and the BBC Sport website."
+  },
+  {
+   "t": "Celtic Challenge: Brython Thunder v Clovers",
+   "s": "Rugby union",
+   "d": "2026-12-12",
+   "time": "12:00",
+   "bbc": [
+    "ip",
+    "on"
+   ],
+   "note": "Women's Celtic Challenge (Wales, Scotland, Ireland). Live on iPlayer and the BBC Sport website."
+  },
+  {
+   "t": "Celtic Challenge: Edinburgh v Gwalia Lightning",
+   "s": "Rugby union",
+   "d": "2026-12-12",
+   "time": "13:00",
+   "bbc": [
+    "ip",
+    "on"
+   ],
+   "note": "Women's Celtic Challenge (Wales, Scotland, Ireland). Live on iPlayer and the BBC Sport website."
+  },
+  {
+   "t": "Celtic Challenge: Edinburgh v Glasgow Warriors",
+   "s": "Rugby union",
+   "d": "2026-12-19",
+   "time": "15:00",
+   "bbc": [
+    "ip",
+    "on"
+   ],
+   "note": "Women's Celtic Challenge (Wales, Scotland, Ireland). Live on iPlayer and the BBC Sport website."
+  },
+  {
+   "t": "Celtic Challenge: Gwalia Lightning v Brython Thunder",
+   "s": "Rugby union",
+   "d": "2026-12-20",
+   "time": "15:00",
+   "bbc": [
+    "ip",
+    "on"
+   ],
+   "note": "Festive Welsh derby. Women's Celtic Challenge (Wales, Scotland, Ireland). Live on iPlayer and the BBC Sport website."
+  },
+  {
+   "t": "Celtic Challenge: Clovers v Brython Thunder",
+   "s": "Rugby union",
+   "d": "2027-01-09",
+   "time": "12:00",
+   "bbc": [
+    "ip",
+    "on"
+   ],
+   "note": "Women's Celtic Challenge (Wales, Scotland, Ireland). Live on iPlayer and the BBC Sport website."
+  },
+  {
+   "t": "Celtic Challenge: Glasgow Warriors v Gwalia Lightning",
+   "s": "Rugby union",
+   "d": "2027-01-09",
+   "time": "14:00",
+   "bbc": [
+    "ip",
+    "on"
+   ],
+   "note": "Women's Celtic Challenge (Wales, Scotland, Ireland). Live on iPlayer and the BBC Sport website."
+  },
+  {
+   "t": "Celtic Challenge: Brython Thunder v Wolfhounds",
+   "s": "Rugby union",
+   "d": "2027-01-16",
+   "time": "12:00",
+   "bbc": [
+    "ip",
+    "on"
+   ],
+   "note": "Women's Celtic Challenge (Wales, Scotland, Ireland). Live on iPlayer and the BBC Sport website."
+  },
+  {
+   "t": "Celtic Challenge: Gwalia Lightning v Edinburgh",
+   "s": "Rugby union",
+   "d": "2027-01-16",
+   "time": "12:00",
+   "bbc": [
+    "ip",
+    "on"
+   ],
+   "note": "Women's Celtic Challenge (Wales, Scotland, Ireland). Live on iPlayer and the BBC Sport website."
+  },
+  {
+   "t": "Celtic Challenge: Glasgow Warriors v Brython Thunder",
+   "s": "Rugby union",
+   "d": "2027-01-23",
+   "time": "14:00",
+   "bbc": [
+    "ip",
+    "on"
+   ],
+   "note": "Women's Celtic Challenge (Wales, Scotland, Ireland). Live on iPlayer and the BBC Sport website."
+  },
+  {
+   "t": "Celtic Challenge: Wolfhounds v Gwalia Lightning",
+   "s": "Rugby union",
+   "d": "2027-01-23",
+   "time": "15:00",
+   "bbc": [
+    "ip",
+    "on"
+   ],
+   "note": "Women's Celtic Challenge (Wales, Scotland, Ireland). Live on iPlayer and the BBC Sport website."
+  },
+  {
+   "t": "Celtic Challenge: Gwalia Lightning v Wolfhounds",
+   "s": "Rugby union",
+   "d": "2027-02-06",
+   "time": "13:00",
+   "bbc": [
+    "ip",
+    "on"
+   ],
+   "note": "Women's Celtic Challenge (Wales, Scotland, Ireland). Live on iPlayer and the BBC Sport website."
+  },
+  {
+   "t": "Celtic Challenge: Brython Thunder v Edinburgh",
+   "s": "Rugby union",
+   "d": "2027-02-06",
+   "time": "14:30",
+   "bbc": [
+    "ip",
+    "on"
+   ],
+   "note": "Women's Celtic Challenge (Wales, Scotland, Ireland). Live on iPlayer and the BBC Sport website."
+  },
+  {
+   "t": "Celtic Challenge: Brython Thunder v Glasgow Warriors",
+   "s": "Rugby union",
+   "d": "2027-02-13",
+   "time": "12:00",
+   "bbc": [
+    "ip",
+    "on"
+   ],
+   "note": "Women's Celtic Challenge (Wales, Scotland, Ireland). Live on iPlayer and the BBC Sport website."
+  },
+  {
+   "t": "Celtic Challenge: Gwalia Lightning v Clovers",
+   "s": "Rugby union",
+   "d": "2027-02-13",
+   "time": "13:00",
+   "bbc": [
+    "ip",
+    "on"
+   ],
+   "note": "Women's Celtic Challenge (Wales, Scotland, Ireland). Live on iPlayer and the BBC Sport website."
+  },
+  {
+   "t": "Celtic Challenge: Clovers v Gwalia Lightning",
+   "s": "Rugby union",
+   "d": "2027-02-20",
+   "time": "12:00",
+   "bbc": [
+    "ip",
+    "on"
+   ],
+   "note": "Women's Celtic Challenge (Wales, Scotland, Ireland). Live on iPlayer and the BBC Sport website."
+  },
+  {
+   "t": "Celtic Challenge: Edinburgh v Brython Thunder",
+   "s": "Rugby union",
+   "d": "2027-02-20",
+   "time": "13:00",
+   "bbc": [
+    "ip",
+    "on"
+   ],
+   "note": "Women's Celtic Challenge (Wales, Scotland, Ireland). Live on iPlayer and the BBC Sport website."
+  },
+  {
+   "t": "Celtic Challenge: Glasgow Warriors v Edinburgh",
+   "s": "Rugby union",
+   "d": "2027-02-26",
+   "time": "19:30",
+   "bbc": [
+    "ip",
+    "on"
+   ],
+   "note": "Women's Celtic Challenge (Wales, Scotland, Ireland). Live on iPlayer and the BBC Sport website."
+  },
+  {
+   "t": "Celtic Challenge: Brython Thunder v Gwalia Lightning",
+   "s": "Rugby union",
+   "d": "2027-02-27",
+   "time": "14:30",
+   "bbc": [
+    "ip",
+    "on"
+   ],
+   "note": "Women's Celtic Challenge (Wales, Scotland, Ireland). Live on iPlayer and the BBC Sport website."
+  },
+  {
+   "t": "Celtic Challenge semi-finals",
+   "s": "Rugby union",
+   "d": "2027-03-13",
+   "bbc": [
+    "ip",
+    "on"
+   ],
+   "st": "p",
+   "note": "Teams and kick-offs TBC. Listed on iPlayer and the BBC Sport website."
+  },
+  {
+   "t": "Celtic Challenge final",
+   "s": "Rugby union",
+   "d": "2027-03-27",
+   "bbc": [
+    "ip",
+    "on"
+   ],
+   "st": "p",
+   "note": "Highest-seeded semi-final winner hosts. Venue and kick-off TBC. Listed on iPlayer and the BBC Sport website."
+  },
+  {
+   "t": "WDF World Darts Championship",
+   "s": "Darts",
+   "d": "2026-11-27",
+   "e": "2026-12-06",
+   "loc": "Lakeside, Frimley Green",
+   "bbc": [
+    "ip"
+   ],
+   "other": "S4C, WDF YouTube",
+   "note": "S4C coverage on iPlayer from Wed 2 Dec (evening sessions 18:00, afternoons 12:00); final Sun 6 Dec from 13:10. Early rounds on WDF YouTube."
+  },
+  {
+   "t": "Women's international: Northern Ireland v Greece",
+   "s": "Football",
+   "d": "2026-12-01",
+   "time": "16:00",
+   "bbc": [
+    "ip",
+    "on"
+   ],
+   "note": "Live on iPlayer and the BBC Sport website."
+  },
+  {
+   "t": "Serie A: Inter v Torino",
+   "s": "Football",
+   "d": "2026-12-13",
+   "time": "14:00",
+   "loc": "San Siro",
+   "bbc": [
+    "ip",
+    "on"
+   ],
+   "note": "BBC Alba and iPlayer."
+  },
+  {
+   "t": "Welsh Cup fourth round: Penybont v Holyhead Hotspur",
+   "s": "Football",
+   "d": "2026-12-13",
+   "time": "17:00",
+   "bbc": [
+    "ip"
+   ],
+   "note": "Live on iPlayer."
+  },
+  {
+   "t": "Cymru Premier: Cardiff Met v Barry Town",
+   "s": "Football",
+   "d": "2026-12-31",
+   "time": "12:30",
+   "bbc": [
+    "ip",
+    "on"
+   ]
+  },
+  {
+   "t": "Cymru Premier: Caernarfon Town v Cardiff Met",
+   "s": "Football",
+   "d": "2027-01-23",
+   "time": "17:15",
+   "bbc": [
+    "ip",
+    "on"
+   ]
+  },
+  {
+   "t": "Scottish Championship: Morton v Partick Thistle",
+   "s": "Football",
+   "d": "2027-01-22",
+   "time": "19:30",
+   "bbc": [
+    "tv",
+    "ip",
+    "on"
+   ],
+   "note": "BBC Scotland, iPlayer and BBC Sport website."
+  },
+  {
+   "t": "Scottish League One: Cove Rangers v Ross County",
+   "s": "Football",
+   "d": "2027-01-30",
+   "time": "17:30",
+   "bbc": [
+    "ip",
+    "on"
+   ],
+   "note": "BBC Alba and iPlayer."
   }
  ],
  "seasons": [
