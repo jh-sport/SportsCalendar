@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-23",
+ "updated": "2026-11-30",
  "events": [
   {
    "t": "Bundesliga: Stuttgart v Borussia Mönchengladbach",
@@ -1429,7 +1429,7 @@
    "bbc": [
     "on"
    ],
-   "note": "Dates confirmed. ITV was the UK broadcaster for 2025; the 2027 UK broadcaster has not been announced. Swimming at Sandwell Aquatics Centre."
+   "note": "Dates confirmed (opening 10 July, closing 17 July). ITV is reported (20 Nov) to have been named exclusive UK broadcaster, as in 2025; not a BBC event. Swimming at Sandwell Aquatics Centre."
   },
   {
    "t": "Super Bowl LXI",
@@ -1525,7 +1525,7 @@
    "bbc": [
     "on"
    ],
-   "note": "2027 TV deal not yet announced."
+   "note": "15 teams (London Broncos promoted). Full 2027 fixtures due from the RFL on Thu 3 Dec. TV deal not yet announced; Sky reported to take 3 of 7 games a round, DAZN likely second partner; the BBC is reported to be leaving."
   },
   {
    "t": "Women's Champions League final",
@@ -6364,32 +6364,6 @@
    "note": "Tue 4 and Wed 5 July, both at Wembley."
   },
   {
-   "t": "Nations League quarter-final: Norway v England",
-   "s": "Football",
-   "d": "2027-03-25",
-   "e": "2027-03-30",
-   "st": "p",
-   "bbc": [
-    "r",
-    "on"
-   ],
-   "note": "Two legs; England at home in the second leg. First legs 25 or 27 March, returns 28 or 30 March; exact days and UK TV to be set. Winners go to the Finals 9–13 June."
-  },
-  {
-   "t": "Nations League play-off: Slovenia v Wales",
-   "s": "Football",
-   "d": "2027-03-25",
-   "e": "2027-03-30",
-   "st": "p",
-   "bbc": [
-    "tv",
-    "ip",
-    "on"
-   ],
-   "other": "S4C",
-   "note": "League A/B promotion/relegation play-off, two legs; Wales at home in the second leg. Exact days TBC."
-  },
-  {
    "t": "Nations League Finals",
    "s": "Football",
    "d": "2027-06-09",
@@ -6398,7 +6372,7 @@
    "bbc": [
     "on"
    ],
-   "note": "Semi-finals 9–10 June, final 13 June. Host due to be chosen by UEFA on 6 Dec 2026. England involved if they beat Norway."
+   "note": "Semi-finals 9–10 June, final 13 June (21:00 CEST). Host (Spain or France) to be chosen by the UEFA Executive Committee on 7 Dec 2026. England involved if they beat Norway."
   },
   {
    "t": "Premier League final day",
@@ -6899,6 +6873,71 @@
    ],
    "other": "Sky Sports",
    "note": "Brentford v Man Utd 20:00 (Sky). 5 Live commentaries. Confirmed by the Premier League (19 Nov)."
+  },
+  {
+   "t": "Nations League quarter-final: Norway v England (1st leg)",
+   "s": "Football",
+   "d": "2027-03-27",
+   "time": "17:00",
+   "loc": "Ullevaal Stadion, Oslo",
+   "bbc": [
+    "r",
+    "on"
+   ],
+   "note": "Kick-off confirmed by the FA. UK TV to be confirmed. Winners go to the Finals 9–13 June."
+  },
+  {
+   "t": "Nations League quarter-final: England v Norway (2nd leg)",
+   "s": "Football",
+   "d": "2027-03-30",
+   "time": "19:45",
+   "loc": "Wembley",
+   "k": 1,
+   "bbc": [
+    "r",
+    "on"
+   ],
+   "note": "Kick-off confirmed by the FA. UK TV to be confirmed. Winners go to the Finals 9–13 June."
+  },
+  {
+   "t": "Nations League play-off: Slovenia v Wales (1st leg)",
+   "s": "Football",
+   "d": "2027-03-27",
+   "time": "19:45",
+   "bbc": [
+    "tv",
+    "ip",
+    "on"
+   ],
+   "other": "S4C",
+   "note": "League A/B promotion/relegation play-off (UEFA: 20:45 CET). BBC channel to be confirmed; listed on iPlayer."
+  },
+  {
+   "t": "Nations League play-off: Wales v Slovenia (2nd leg)",
+   "s": "Football",
+   "d": "2027-03-30",
+   "time": "19:45",
+   "bbc": [
+    "tv",
+    "ip",
+    "on"
+   ],
+   "other": "S4C",
+   "note": "League A/B promotion/relegation play-off, second leg in Wales (venue TBC). BBC channel to be confirmed; listed on iPlayer."
+  },
+  {
+   "t": "Men's T20 World Cup",
+   "s": "Cricket",
+   "d": "2028-10-12",
+   "e": "2028-11-12",
+   "loc": "Australia and New Zealand",
+   "k": 1,
+   "bbc": [
+    "r",
+    "on"
+   ],
+   "note": "Window approved by the ICC (Nov 2026). Test Match Special ICC rights run to 2027; 2028 radio rights TBC.",
+   "st": "r"
   }
  ],
  "seasons": [
@@ -7070,7 +7109,7 @@
  "watch": [
   {
    "t": "Super League rights for 2027",
-   "b": "The BBC's 2024–26 deal has ended. Reports (Oct 2026) say the BBC is pulling out for budget reasons, with Sky (3 games a round) and DAZN (4) close to 2027 deals; the BBC says no final decision has been made. 18 Nov reports: a Sky/DAZN announcement is imminent after the NRL–DAZN tie-up; the BBC may seek a Challenge Cup final-only deal."
+   "b": "The BBC's 2024–26 deal has ended. Reports (Oct 2026) say the BBC is pulling out for budget reasons, with Sky (3 games a round) and DAZN (4) close to 2027 deals; the BBC says no final decision has been made. 18 Nov reports: a Sky/DAZN announcement is imminent after the NRL–DAZN tie-up; the BBC may seek a Challenge Cup final-only deal. 25 Nov: Sky set for 3 of the 7 games a round; full 2027 fixtures out 3 Dec (Magic Weekend 2 Dec). Still no announcement on the BBC or the Challenge Cup final (5 June 2027)."
   },
   {
    "t": "Rugby League World Cup on Premier Sports",
@@ -7102,7 +7141,7 @@
   },
   {
    "t": "Boxxer's free-to-air partner",
-   "b": "The 4 Dec Copper Box card (Azim v Gollaz Valenzuela) is billed as DAZN plus a UK free-to-air partner 'to be announced'. Watch whether the BBC Two/iPlayer arrangement continues."
+   "b": "The 4 Dec Copper Box card (Azim v Gollaz Valenzuela) is billed as free-to-air in the UK and Ireland with DAZN internationally, but the UK channel was still unnamed on 30 Nov. Azim's previous fight (May) was on BBC Two. No further Boxxer dates found for Jan–Feb 2027."
   },
   {
    "t": "Six Nations 2027: BBC's fifth game",
@@ -7110,7 +7149,7 @@
   },
   {
    "t": "Invictus Games 2027 UK broadcaster",
-   "b": "Birmingham, 10–17 July 2027. ITV held the 2025 rights; no 2027 UK broadcaster announced."
+   "b": "ITV is reported (20 Nov 2026) to be the exclusive UK broadcaster for Birmingham, 10–17 July 2027, so no BBC coverage expected. Confirm with the Invictus Games Foundation."
   }
  ]
 }
