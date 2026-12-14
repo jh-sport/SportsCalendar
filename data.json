@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-14",
  "events": [
   {
    "t": "Bundesliga: Stuttgart v Borussia Mönchengladbach",
@@ -75,8 +75,8 @@
   {
    "t": "FA Cup third round",
    "s": "Football",
-   "d": "2027-01-09",
-   "e": "2027-01-10",
+   "d": "2027-01-08",
+   "e": "2027-01-11",
    "k": 1,
    "bbc": [
     "tv",
@@ -84,7 +84,8 @@
     "r",
     "on"
    ],
-   "note": "Premier League and Championship clubs enter."
+   "note": "Premier League and Championship clubs enter. TV picks (The FA, 11 Dec): Fri 8 Jan Bradford v Arsenal 19:45 (TNT); Sat 9 Jan Sunderland v Middlesbrough 12:15 (TNT), Forest v Liverpool 17:15 (BBC One), Exeter v Man City 20:00 (TNT); Sun 10 Jan Coventry v Barrow 12:00 (TNT), Mansfield v Spurs 13:30 (BBC One), Chelsea v Man Utd 16:30 (TNT); Mon 11 Jan Blackburn v Newcastle 19:30 (TNT), with the fourth-round draw before kick-off. Further picks to follow. 5 Live commentaries.",
+   "other": "TNT Sports"
   },
   {
    "t": "FA Cup fourth round",
@@ -1461,7 +1462,7 @@
     "ip",
     "on"
    ],
-   "note": "Sun 13 Dec, 5.45–7.15pm on BBC One and iPlayer, live from Salford. Hosts Clare Balding, Gabby Logan and Alex Scott. A new Men's Footballer of the Year award is presented on the night.",
+   "note": "Sun 13 Dec, 5.45–7.15pm on BBC One and iPlayer, live from Salford. Hosts Clare Balding, Gabby Logan and Alex Scott. A new Men's Footballer of the Year award is presented on the night. Harry Kane won, with Amy Hunt second.",
    "d": "2026-12-13",
    "time": "17:45",
    "loc": "Salford",
@@ -2187,7 +2188,7 @@
     "on"
    ],
    "other": "TNT Sports / Prime Video",
-   "note": "Two legs: 16/17 and 23/24 Feb. Draw late January. BBC One highlights each Wednesday.",
+   "note": "Two legs: 16/17 and 23/24 Feb. Draw Fri 29 Jan (UEFA); round-of-16 draw Fri 26 Feb. BBC One highlights each Wednesday.",
    "d": "2027-02-16",
    "e": "2027-02-24"
   },
@@ -2283,7 +2284,7 @@
     "on"
    ],
    "other": "Sky Sports / TNT Sports",
-   "note": "Brentford v Newcastle 12:30 (TNT); Bournemouth v Coventry, Leeds v Fulham, Man City v Hull 15:00; Liverpool v Spurs 17:30 (Sky). Forest v Everton moved to Sun 20 Dec because of Everton's Carabao Cup quarter-final. 5 Live commentaries."
+   "note": "Brentford v Newcastle 12:30 (TNT); Bournemouth v Coventry, Leeds v Fulham, Man City v Hull 15:00; Liverpool v Spurs 17:30 (Sky). Forest v Everton moved to Sun 20 Dec because of Everton's Carabao Cup quarter-final (Thu 17 Dec). 5 Live commentaries."
   },
   {
    "t": "Scottish Premiership: Hearts v Hibs",
@@ -2324,7 +2325,7 @@
     "on"
    ],
    "other": "Sky Sports / TNT Sports",
-   "note": "Arsenal v Liverpool, Brighton v Hull, Palace v Coventry, Everton v Newcastle, Fulham v Man City, Ipswich v Spurs, Leeds v Bournemouth, Man Utd v Chelsea, Forest v Brentford, Sunderland v Aston Villa. Listed at 3pm until TV picks are announced (released in blocks a few weeks ahead). MOTD Sat night and MOTD2 Sun night on BBC One; 5 Live commentaries.",
+   "note": "Arsenal v Liverpool, Brighton v Hull, Palace v Coventry, Everton v Newcastle, Fulham v Man City, Ipswich v Spurs, Leeds v Bournemouth, Man Utd v Chelsea, Forest v Brentford, Sunderland v Aston Villa. Listed at 3pm until TV picks are announced (released in blocks a few weeks ahead). MOTD Sat night and MOTD2 Sun night on BBC One; 5 Live commentaries. February TV picks due from the Premier League in the week of 21 Dec.",
    "st": "p"
   },
   {
@@ -2338,7 +2339,7 @@
     "on"
    ],
    "other": "Sky Sports / TNT Sports",
-   "note": "Wed 10 Feb: Aston Villa v Bournemouth, Coventry v Liverpool, Palace v Brentford, Everton v Leeds, Fulham v Forest, Hull v Sunderland, Ipswich v Arsenal, Man Utd v Brighton, Newcastle v Chelsea, Spurs v Man City. Listed at 8pm until TV picks are announced. Match of the Day highlights on BBC One that evening; 5 Live commentaries.",
+   "note": "Wed 10 Feb: Aston Villa v Bournemouth, Coventry v Liverpool, Palace v Brentford, Everton v Leeds, Fulham v Forest, Hull v Sunderland, Ipswich v Arsenal, Man Utd v Brighton, Newcastle v Chelsea, Spurs v Man City. Listed at 8pm until TV picks are announced. Match of the Day highlights on BBC One that evening; 5 Live commentaries. February TV picks due from the Premier League in the week of 21 Dec.",
    "st": "p"
   },
   {
@@ -2352,7 +2353,7 @@
     "on"
    ],
    "other": "Sky Sports / TNT Sports",
-   "note": "Bournemouth v Palace, Arsenal v Fulham, Brentford v Coventry, Brighton v Spurs, Chelsea v Ipswich, Leeds v Aston Villa, Liverpool v Hull, Man City v Newcastle, Forest v Man Utd, Sunderland v Everton. Listed at 3pm until TV picks are announced (released in blocks a few weeks ahead). MOTD Sat night and MOTD2 Sun night on BBC One; 5 Live commentaries.",
+   "note": "Bournemouth v Palace, Arsenal v Fulham, Brentford v Coventry, Brighton v Spurs, Chelsea v Ipswich, Leeds v Aston Villa, Liverpool v Hull, Man City v Newcastle, Forest v Man Utd, Sunderland v Everton. Listed at 3pm until TV picks are announced (released in blocks a few weeks ahead). MOTD Sat night and MOTD2 Sun night on BBC One; 5 Live commentaries. February TV picks due from the Premier League in the week of 21 Dec.",
    "st": "p"
   },
   {
@@ -2366,7 +2367,7 @@
     "on"
    ],
    "other": "Sky Sports / TNT Sports",
-   "note": "Aston Villa v Chelsea, Coventry v Bournemouth, Palace v Sunderland, Everton v Forest, Fulham v Leeds, Hull v Man City, Ipswich v Brighton, Man Utd v Arsenal, Newcastle v Brentford, Spurs v Liverpool. Listed at 3pm until TV picks are announced (released in blocks a few weeks ahead). MOTD Sat night and MOTD2 Sun night on BBC One; 5 Live commentaries.",
+   "note": "Aston Villa v Chelsea, Coventry v Bournemouth, Palace v Sunderland, Everton v Forest, Fulham v Leeds, Hull v Man City, Ipswich v Brighton, Man Utd v Arsenal, Newcastle v Brentford, Spurs v Liverpool. Listed at 3pm until TV picks are announced (released in blocks a few weeks ahead). MOTD Sat night and MOTD2 Sun night on BBC One; 5 Live commentaries. February TV picks due from the Premier League in the week of 21 Dec.",
    "st": "p"
   },
   {
@@ -4456,7 +4457,7 @@
    ],
    "other": "ITV",
    "time": "17:00",
-   "note": "Kick-off 18:00 CEST."
+   "note": "Wembley. Kick-off 18:00 CEST (17:00 UK)."
   },
   {
    "t": "Wimbledon: ladies' singles final",
@@ -4708,7 +4709,7 @@
    "t": "Premier League",
    "d": "2026-12-20",
    "other": "Sky Sports",
-   "note": "Brighton v Ipswich, Sunderland v Palace 14:00 (Sky); Forest v Everton 14:00 (moved from Sat 19 Dec; broadcaster TBC); Arsenal v Man Utd 16:30 (Sky). 5 Live commentaries.",
+   "note": "Brighton v Ipswich, Sunderland v Palace 14:00 (Sky); Forest v Everton 14:00 (Sky; moved from Sat 19 Dec); Arsenal v Man Utd 16:30 (Sky). 5 Live commentaries.",
    "s": "Football",
    "bbc": [
     "tv",
@@ -5375,11 +5376,12 @@
    "d": "2026-12-20",
    "time": "14:30",
    "bbc": [
+    "rb",
     "ip",
     "on"
    ],
-   "other": "Sky Sports (TBC)",
-   "note": "Live on iPlayer."
+   "other": "Sky Sports Mix",
+   "note": "Live on BBC Red Button and iPlayer."
   },
   {
    "t": "SWPL: Hibernian v Rangers",
@@ -6136,13 +6138,13 @@
    "t": "Carabao Cup quarter-final",
    "s": "Football",
    "d": "2026-12-15",
-   "time": "19:00",
+   "time": "20:00",
    "bbc": [
     "r",
     "on"
    ],
    "other": "Sky Sports",
-   "note": "Fleetwood Town v Everton 19:00 (Highbury Stadium; moved from Thu 17 Dec); Man City v Bradford City 20:00 (Sky Sports). 5 Live commentary."
+   "note": "Man City v Bradford City 20:00 (Sky Sports). 5 Live commentary."
   },
   {
    "t": "Carabao Cup quarter-final",
@@ -6154,7 +6156,7 @@
     "on"
    ],
    "other": "Sky Sports",
-   "note": "Crystal Palace v Sunderland 19:30 (Sky Sports); Liverpool v Bournemouth 20:00. 5 Live commentary."
+   "note": "Crystal Palace v Sunderland 19:30 (Sky Sports+); Liverpool v Bournemouth 20:00 (Sky Sports). 5 Live commentary."
   },
   {
    "t": "Carabao Cup semi-finals (1st legs)",
@@ -6167,7 +6169,7 @@
     "on"
    ],
    "other": "Sky Sports",
-   "note": "Week of 11 Jan; exact nights set after the quarter-finals."
+   "note": "Week of 11 Jan; exact nights to be set by the EFL after the quarter-finals (17 Dec)."
   },
   {
    "t": "Carabao Cup semi-finals (2nd legs)",
@@ -6180,7 +6182,7 @@
     "on"
    ],
    "other": "Sky Sports",
-   "note": "Week of 1 Feb; exact nights set after the quarter-finals."
+   "note": "Week of 1 Feb; exact nights to be set by the EFL after the quarter-finals (17 Dec)."
   },
   {
    "t": "FA Cup third round draw",
@@ -7054,6 +7056,170 @@
    ],
    "other": "Sky Sports",
    "note": "Men's and women's finals. Venue to be announced in January (Lord's reported)."
+  },
+  {
+   "t": "UEC Road European Championships",
+   "s": "Cycling",
+   "d": "2028-09-19",
+   "e": "2028-09-24",
+   "loc": "North Brabant, Netherlands",
+   "bbc": [
+    "on"
+   ],
+   "st": "r",
+   "note": "Dates per cycling press (UEC). UK broadcaster not announced."
+  },
+  {
+   "t": "Chicago Marathon",
+   "s": "Athletics",
+   "d": "2028-10-08",
+   "loc": "Chicago",
+   "bbc": [
+    "on"
+   ],
+   "st": "p",
+   "note": "World Marathon Major. Date listed by the organiser as anticipated, subject to change."
+  },
+  {
+   "t": "UCI Road World Championships",
+   "s": "Cycling",
+   "d": "2028-10-22",
+   "e": "2028-10-29",
+   "loc": "Abu Dhabi",
+   "bbc": [
+    "on"
+   ],
+   "st": "r",
+   "note": "Pushed back a week because of the heat (per cycling press). UK broadcaster not announced."
+  },
+  {
+   "t": "Carabao Cup quarter-final",
+   "s": "Football",
+   "d": "2026-12-17",
+   "time": "20:00",
+   "loc": "Highbury Stadium, Fleetwood",
+   "bbc": [
+    "r",
+    "on"
+   ],
+   "other": "Sky Sports",
+   "note": "Fleetwood Town v Everton 20:00 (Thursday), per the EFL's quarter-final schedule; Forest v Everton moved to Sun 20 Dec as a result. 5 Live commentary."
+  },
+  {
+   "t": "FA Cup third round: Nottingham Forest v Liverpool",
+   "s": "Football",
+   "d": "2027-01-09",
+   "time": "17:15",
+   "loc": "City Ground",
+   "k": 1,
+   "bbc": [
+    "tv",
+    "ip",
+    "r",
+    "on"
+   ],
+   "other": "TNT Sports",
+   "note": "Live on BBC One and iPlayer (also TNT Sports). BBC pick confirmed by The FA (11 Dec)."
+  },
+  {
+   "t": "FA Cup third round: Mansfield Town v Tottenham",
+   "s": "Football",
+   "d": "2027-01-10",
+   "time": "13:30",
+   "loc": "Field Mill",
+   "bbc": [
+    "tv",
+    "ip",
+    "r",
+    "on"
+   ],
+   "other": "TNT Sports",
+   "note": "Live on BBC One and iPlayer (also TNT Sports). BBC pick confirmed by The FA (11 Dec)."
+  },
+  {
+   "t": "Scottish Cup fourth round: Brechin City v Dundee",
+   "s": "Football",
+   "d": "2027-01-15",
+   "time": "19:45",
+   "loc": "Glebe Park",
+   "bbc": [
+    "tv",
+    "ip",
+    "on"
+   ],
+   "note": "Live on BBC Scotland and iPlayer. Pick confirmed by the Scottish FA (4 Dec)."
+  },
+  {
+   "t": "Scottish Cup fourth round: Greenock Morton v Aberdeen",
+   "s": "Football",
+   "d": "2027-01-16",
+   "time": "12:15",
+   "loc": "Cappielow",
+   "bbc": [
+    "tv",
+    "ip",
+    "on"
+   ],
+   "note": "Live on BBC One Scotland and iPlayer. Pick confirmed by the Scottish FA (4 Dec). Other ties on Premier Sports: Ross County v Rangers (Sun 13:00), Motherwell v Celtic (Sun 16:00), Partick Thistle v St Mirren (Mon 19:45)."
+  },
+  {
+   "t": "Serie A: Parma v Napoli",
+   "s": "Football",
+   "d": "2027-01-03",
+   "time": "17:00",
+   "bbc": [
+    "ip",
+    "on"
+   ],
+   "other": "DAZN",
+   "note": "BBC Alba and iPlayer."
+  },
+  {
+   "t": "SWPL: Motherwell v Hibernian",
+   "s": "Football",
+   "d": "2027-01-17",
+   "time": "16:10",
+   "bbc": [
+    "ip",
+    "on"
+   ],
+   "note": "BBC Alba and iPlayer."
+  },
+  {
+   "t": "Women's Champions League quarter-final draw",
+   "s": "Football",
+   "d": "2026-12-18",
+   "loc": "Nyon",
+   "bbc": [
+    "on"
+   ],
+   "note": "Date per UEFA (subject to change). Covers the knockout play-off pairings and quarter-final path."
+  },
+  {
+   "t": "Women's Champions League knockout play-offs",
+   "s": "Football",
+   "d": "2027-02-03",
+   "e": "2027-02-11",
+   "bbc": [
+    "tv",
+    "ip",
+    "on"
+   ],
+   "st": "p",
+   "note": "Two legs: 3/4 and 10/11 Feb (UEFA). BBC shows selected Women's Champions League games; picks TBC."
+  },
+  {
+   "t": "Women's Champions League quarter-finals",
+   "s": "Football",
+   "d": "2027-03-23",
+   "e": "2027-04-01",
+   "bbc": [
+    "tv",
+    "ip",
+    "on"
+   ],
+   "st": "p",
+   "note": "First legs 23/24 Mar, second legs 31 Mar/1 Apr (UEFA). BBC shows selected Women's Champions League games; picks TBC."
   }
  ],
  "seasons": [
@@ -7225,7 +7391,7 @@
  "watch": [
   {
    "t": "Super League rights for 2027",
-   "b": "Confirmed: Sky has a new three-year deal (2027–29: three games a round, Magic Weekend, play-offs, Grand Final) and DAZN takes the rest (formal announcement pending, tied to the NRL partnership). The BBC's 2024–26 deal is not renewed. Watch for any BBC Challenge Cup final deal (5 June 2027)."
+   "b": "Sky's new three-year deal (2027–29, reported 3 Dec) is no longer exclusive: about 100 games a season (first two picks each round, plus Magic Weekend, play-offs and Grand Final). The rest go to a second broadcaster, expected to be DAZN but not yet announced. The BBC's 2024–26 deal is not renewed. Watch for the Challenge Cup final (5 June 2027) broadcaster: it is a protected free-to-air event."
   },
   {
    "t": "Rugby League World Cup on Premier Sports",
