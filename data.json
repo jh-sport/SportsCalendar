@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-21",
  "events": [
   {
    "t": "Bundesliga: Stuttgart v Borussia Mönchengladbach",
@@ -462,7 +462,7 @@
     "on"
    ],
    "other": "S4C (Wales)",
-   "note": "Every match on the BBC in the UK. All five rounds are Saturday triple-headers."
+   "note": "Every match on the BBC in the UK (S4C in Wales). All five rounds are Saturday triple-headers: 10, 17, 24 Apr, 8, 15 May (fallow week 1 May). Individual matches listed."
   },
   {
    "t": "W6N: Wales v England",
@@ -6169,7 +6169,7 @@
     "on"
    ],
    "other": "Sky Sports",
-   "note": "Week of 11 Jan; exact nights to be set by the EFL after the quarter-finals (17 Dec)."
+   "note": "Everton v Man City and Liverpool v Crystal Palace (Everton and Liverpool at home first; draw 17 Dec). Week of 11 Jan; exact nights and kick-offs to be confirmed by the EFL. Sky Sports; 5 Live commentaries."
   },
   {
    "t": "Carabao Cup semi-finals (2nd legs)",
@@ -6182,7 +6182,7 @@
     "on"
    ],
    "other": "Sky Sports",
-   "note": "Week of 1 Feb; exact nights to be set by the EFL after the quarter-finals (17 Dec)."
+   "note": "Man City v Everton and Crystal Palace v Liverpool. Week of 1 Feb; exact nights and kick-offs to be confirmed by the EFL. Final Sun 21 Mar at Wembley."
   },
   {
    "t": "FA Cup third round draw",
@@ -7220,6 +7220,253 @@
    ],
    "st": "p",
    "note": "First legs 23/24 Mar, second legs 31 Mar/1 Apr (UEFA). BBC shows selected Women's Champions League games; picks TBC."
+  },
+  {
+   "t": "FA Cup third round: Newport County v Swansea City",
+   "s": "Football",
+   "d": "2027-01-09",
+   "time": "12:15",
+   "loc": "Rodney Parade, Newport",
+   "bbc": [
+    "tv",
+    "ip",
+    "on"
+   ],
+   "note": "South Wales derby. Live on BBC One Wales, iPlayer and the BBC Sport website (per wheresthematch BBC listings, 21 Dec)."
+  },
+  {
+   "t": "FA Cup third round: Wrexham v Watford",
+   "s": "Football",
+   "d": "2027-01-09",
+   "time": "17:15",
+   "loc": "Racecourse Ground, Wrexham",
+   "bbc": [
+    "ip",
+    "on"
+   ],
+   "note": "Live on iPlayer and the BBC Sport website (per wheresthematch BBC listings, 21 Dec)."
+  },
+  {
+   "t": "WSL: Crystal Palace v Manchester United",
+   "s": "Football",
+   "d": "2027-01-10",
+   "time": "12:00",
+   "bbc": [
+    "tv",
+    "ip",
+    "on"
+   ],
+   "note": "Live on BBC One and iPlayer. Kick-off moved to 12:00 (Crystal Palace, 15 Dec)."
+  },
+  {
+   "t": "WSL: Arsenal v Liverpool",
+   "s": "Football",
+   "d": "2027-01-20",
+   "time": "19:15",
+   "bbc": [
+    "ip",
+    "on"
+   ],
+   "note": "Wednesday night game, live on BBC (iPlayer and BBC Sport website per wheresthematch). Confirmed by Liverpool FC (Dec)."
+  },
+  {
+   "t": "Women's Six Nations: Italy v France",
+   "s": "Rugby union",
+   "d": "2027-04-10",
+   "time": "12:30",
+   "bbc": [
+    "tv",
+    "ip",
+    "on"
+   ],
+   "other": "S4C (Wales)",
+   "note": "Super Saturday triple-header. Every match on the BBC in the UK (S4C also in Wales); which BBC channel per match TBC. Kick-off per Six Nations schedule (Scottish Rugby, Planet Rugby)."
+  },
+  {
+   "t": "Women's Six Nations: Wales v England",
+   "s": "Rugby union",
+   "d": "2027-04-10",
+   "time": "14:45",
+   "bbc": [
+    "tv",
+    "ip",
+    "on"
+   ],
+   "other": "S4C (Wales)",
+   "note": "Super Saturday triple-header. Every match on the BBC in the UK (S4C also in Wales); which BBC channel per match TBC. Kick-off per Six Nations schedule (Scottish Rugby, Planet Rugby)."
+  },
+  {
+   "t": "Women's Six Nations: Scotland v Ireland",
+   "s": "Rugby union",
+   "d": "2027-04-10",
+   "time": "17:00",
+   "bbc": [
+    "tv",
+    "ip",
+    "on"
+   ],
+   "other": "S4C (Wales)",
+   "note": "Super Saturday triple-header. Every match on the BBC in the UK (S4C also in Wales); which BBC channel per match TBC. Kick-off per Six Nations schedule (Scottish Rugby, Planet Rugby).",
+   "loc": "Scottish Gas Murrayfield, Edinburgh"
+  },
+  {
+   "t": "Women's Six Nations: Italy v Wales",
+   "s": "Rugby union",
+   "d": "2027-04-17",
+   "time": "12:15",
+   "bbc": [
+    "tv",
+    "ip",
+    "on"
+   ],
+   "other": "S4C (Wales)",
+   "note": "Super Saturday triple-header. Every match on the BBC in the UK (S4C also in Wales); which BBC channel per match TBC. Kick-off per Six Nations schedule (Scottish Rugby, Planet Rugby)."
+  },
+  {
+   "t": "Women's Six Nations: Ireland v France",
+   "s": "Rugby union",
+   "d": "2027-04-17",
+   "time": "14:30",
+   "bbc": [
+    "tv",
+    "ip",
+    "on"
+   ],
+   "other": "S4C (Wales)",
+   "note": "Super Saturday triple-header. Every match on the BBC in the UK (S4C also in Wales); which BBC channel per match TBC. Kick-off per Six Nations schedule (Scottish Rugby, Planet Rugby).",
+   "loc": "Dexcom Stadium, Galway"
+  },
+  {
+   "t": "Women's Six Nations: England v Scotland",
+   "s": "Rugby union",
+   "d": "2027-04-17",
+   "time": "16:45",
+   "bbc": [
+    "tv",
+    "ip",
+    "on"
+   ],
+   "other": "S4C (Wales)",
+   "note": "Super Saturday triple-header. Every match on the BBC in the UK (S4C also in Wales); which BBC channel per match TBC. Kick-off per Six Nations schedule (Scottish Rugby, Planet Rugby)."
+  },
+  {
+   "t": "Women's Six Nations: Wales v Ireland",
+   "s": "Rugby union",
+   "d": "2027-04-24",
+   "time": "12:30",
+   "bbc": [
+    "tv",
+    "ip",
+    "on"
+   ],
+   "other": "S4C (Wales)",
+   "note": "Super Saturday triple-header. Every match on the BBC in the UK (S4C also in Wales); which BBC channel per match TBC. Kick-off per Six Nations schedule (Scottish Rugby, Planet Rugby)."
+  },
+  {
+   "t": "Women's Six Nations: France v Scotland",
+   "s": "Rugby union",
+   "d": "2027-04-24",
+   "time": "14:45",
+   "bbc": [
+    "tv",
+    "ip",
+    "on"
+   ],
+   "other": "S4C (Wales)",
+   "note": "Super Saturday triple-header. Every match on the BBC in the UK (S4C also in Wales); which BBC channel per match TBC. Kick-off per Six Nations schedule (Scottish Rugby, Planet Rugby)."
+  },
+  {
+   "t": "Women's Six Nations: England v Italy",
+   "s": "Rugby union",
+   "d": "2027-04-24",
+   "time": "17:00",
+   "bbc": [
+    "tv",
+    "ip",
+    "on"
+   ],
+   "other": "S4C (Wales)",
+   "note": "Super Saturday triple-header. Every match on the BBC in the UK (S4C also in Wales); which BBC channel per match TBC. Kick-off per Six Nations schedule (Scottish Rugby, Planet Rugby)."
+  },
+  {
+   "t": "Women's Six Nations: France v Wales",
+   "s": "Rugby union",
+   "d": "2027-05-08",
+   "time": "12:30",
+   "bbc": [
+    "tv",
+    "ip",
+    "on"
+   ],
+   "other": "S4C (Wales)",
+   "note": "Super Saturday triple-header. Every match on the BBC in the UK (S4C also in Wales); which BBC channel per match TBC. Kick-off per Six Nations schedule (Scottish Rugby, Planet Rugby)."
+  },
+  {
+   "t": "Women's Six Nations: Ireland v England",
+   "s": "Rugby union",
+   "d": "2027-05-08",
+   "time": "14:45",
+   "bbc": [
+    "tv",
+    "ip",
+    "on"
+   ],
+   "other": "S4C (Wales)",
+   "note": "Super Saturday triple-header. Every match on the BBC in the UK (S4C also in Wales); which BBC channel per match TBC. Kick-off per Six Nations schedule (Scottish Rugby, Planet Rugby).",
+   "loc": "Aviva Stadium, Dublin"
+  },
+  {
+   "t": "Women's Six Nations: Scotland v Italy",
+   "s": "Rugby union",
+   "d": "2027-05-08",
+   "time": "17:00",
+   "bbc": [
+    "tv",
+    "ip",
+    "on"
+   ],
+   "other": "S4C (Wales)",
+   "note": "Super Saturday triple-header. Every match on the BBC in the UK (S4C also in Wales); which BBC channel per match TBC. Kick-off per Six Nations schedule (Scottish Rugby, Planet Rugby)."
+  },
+  {
+   "t": "Women's Six Nations: Italy v Ireland",
+   "s": "Rugby union",
+   "d": "2027-05-15",
+   "time": "12:15",
+   "bbc": [
+    "tv",
+    "ip",
+    "on"
+   ],
+   "other": "S4C (Wales)",
+   "note": "Super Saturday triple-header. Every match on the BBC in the UK (S4C also in Wales); which BBC channel per match TBC. Kick-off per Six Nations schedule (Scottish Rugby, Planet Rugby)."
+  },
+  {
+   "t": "Women's Six Nations: Scotland v Wales",
+   "s": "Rugby union",
+   "d": "2027-05-15",
+   "time": "14:30",
+   "bbc": [
+    "tv",
+    "ip",
+    "on"
+   ],
+   "other": "S4C (Wales)",
+   "note": "Super Saturday triple-header. Every match on the BBC in the UK (S4C also in Wales); which BBC channel per match TBC. Kick-off per Six Nations schedule (Scottish Rugby, Planet Rugby)."
+  },
+  {
+   "t": "Women's Six Nations: England v France",
+   "s": "Rugby union",
+   "d": "2027-05-15",
+   "time": "16:45",
+   "bbc": [
+    "tv",
+    "ip",
+    "on"
+   ],
+   "other": "S4C (Wales)",
+   "note": "Final-round potential Grand Slam decider. Super Saturday triple-header. Every match on the BBC in the UK (S4C also in Wales); which BBC channel per match TBC. Kick-off per Six Nations schedule (Scottish Rugby, Planet Rugby).",
+   "k": 1
   }
  ],
  "seasons": [
